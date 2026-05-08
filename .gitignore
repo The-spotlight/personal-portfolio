@@ -1,0 +1,31 @@
+# IDE 相关
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志文件
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# 临时文件
+*.tmp
+*.cache
+
+# 构建产物（如果需要）
+dist/
+build/
+
+# Docker 相关（可选，通常不需要忽略）
+# docker-compose.override.yml

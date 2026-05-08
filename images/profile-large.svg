@@ -1,0 +1,18 @@
+<svg width="500" height="600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1f2937;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#111827;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="500" height="600" rx="12" fill="url(#grad1)"/>
+  <!-- 头像轮廓 -->
+  <circle cx="250" cy="200" r="100" fill="#374151" stroke="#60a5fa" stroke-width="3"/>
+  <!-- 面部特征 -->
+  <circle cx="220" cy="180" r="6" fill="#60a5fa"/>
+  <circle cx="280" cy="180" r="6" fill="#60a5fa"/>
+  <path d="M 210 220 Q 250 240 290 220" stroke="#60a5fa" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- 肩膀和身体 -->
+  <path d="M 150 350 Q 250 300 350 350" stroke="#60a5fa" stroke-width="40" fill="none" stroke-linecap="round" opacity="0.8"/>
+  <rect x="200" y="380" width="100" height="150" rx="8" fill="#374151" stroke="#60a5fa" stroke-width="2"/>
+</svg>

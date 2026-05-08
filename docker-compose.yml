@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: personal-website-frontend
+    ports:
+      - "31358:80"
+    restart: unless-stopped
+    networks:
+      - personal-website-network
+
+networks:
+  personal-website-network:
+    driver: bridge

@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>关于我 - 个人主页</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="logo">
+                <h1>我的个人主页</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="about.html" class="active">关于我</a></li>
+                <li><a href="portfolio.html">作品展示</a></li>
+                <li><a href="interests.html">兴趣爱好</a></li>
+                <li><a href="contact.html">联系我</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- 主要内容区域 -->
+    <main class="main-content">
+        <!-- 页面标题 -->
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">关于我</h1>
+                <p class="page-subtitle">了解我的背景、经历和理念</p>
+            </div>
+        </section>
+
+        <!-- 个人介绍 -->
+        <section class="about-section">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-image">
+                        <img src="images/profile-large.svg" alt="个人照片" class="about-img">
+                    </div>
+                    <div class="about-text">
+                        <h2>自我介绍</h2>
+                        <p>
+                            你好！我是一名充满热情的全栈开发者，专注于Web应用开发和用户体验设计。
+                            我热爱编程，享受将想法转化为现实的过程。
+                        </p>
+                        <p>
+                            在我的职业生涯中，我参与过多个项目的开发，从简单的静态网站到复杂的
+                            企业级应用。我始终相信，好的代码不仅要功能完善，更要易于维护和扩展。
+                        </p>
+                        <p>
+                            除了技术能力，我也注重团队协作和沟通。我相信技术是服务于人的，
+                            理解用户需求、与团队有效沟通是成功项目的关键。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 教育经历 -->
+        <section class="education-section">
+            <div class="container">
+                <h2 class="section-title">教育经历</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-year">2022-至今</div>
+                        <div class="timeline-content">
+                            <h3>XX大学 - 软件工程（研究生）</h3>
+                            <p>研究方向：Web应用开发、分布式系统</p>
+                            <ul>
+                                <li>GPA: 3.8/4.0</li>
+                                <li>主要课程：高级软件工程、分布式系统、机器学习</li>
+                                <li>参与导师项目：企业级Web应用开发</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">2018-2022</div>
+                        <div class="timeline-content">
+                            <h3>XX大学 - 计算机科学与技术（本科）</h3>
+                            <p>专业排名：前10%</p>
+                            <ul>
+                                <li>GPA: 3.7/4.0</li>
+                                <li>主要课程：数据结构、算法设计、数据库系统、计算机网络</li>
+                                <li>获得优秀毕业生称号</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 工作经历 -->
+        <section class="experience-section">
+            <div class="container">
+                <h2 class="section-title">工作经历</h2>
+                <table class="experience-table">
+                    <thead>
+                        <tr>
+                            <th>时间</th>
+                            <th>公司</th>
+                            <th>职位</th>
+                            <th>主要职责</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>2023.06-至今</td>
+                            <td>XX科技有限公司</td>
+                            <td>全栈开发工程师</td>
+                            <td>
+                                <ul>
+                                    <li>负责前端页面开发和优化</li>
+                                    <li>参与后端API设计和开发</li>
+                                    <li>协助团队进行代码审查和技术分享</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>2022.07-2023.05</td>
+                            <td>XX互联网公司</td>
+                            <td>前端开发工程师（实习）</td>
+                            <td>
+                                <ul>
+                                    <li>使用React开发用户界面</li>
+                                    <li>优化页面性能和用户体验</li>
+                                    <li>参与产品需求讨论和设计评审</li>
+                                </ul>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 技能树 -->
+        <section class="skills-section">
+            <div class="container">
+                <h2 class="section-title">技能专长</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3>前端技术</h3>
+                        <ul class="skill-tags">
+                            <li>HTML5</li>
+                            <li>CSS3</li>
+                            <li>JavaScript</li>
+                            <li>TypeScript</li>
+                            <li>React</li>
+                            <li>Vue.js</li>
+                            <li>Angular</li>
+                            <li>Tailwind CSS</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3>后端技术</h3>
+                        <ul class="skill-tags">
+                            <li>Node.js</li>
+                            <li>Python</li>
+                            <li>Java</li>
+                            <li>Express</li>
+                            <li>Django</li>
+                            <li>Spring Boot</li>
+                            <li>RESTful API</li>
+                            <li>GraphQL</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3>数据库</h3>
+                        <ul class="skill-tags">
+                            <li>MySQL</li>
+                            <li>PostgreSQL</li>
+                            <li>MongoDB</li>
+                            <li>Redis</li>
+                            <li>SQLite</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3>工具与平台</h3>
+                        <ul class="skill-tags">
+                            <li>Git</li>
+                            <li>Docker</li>
+                            <li>Kubernetes</li>
+                            <li>CI/CD</li>
+                            <li>AWS</li>
+                            <li>Linux</li>
+                            <li>Webpack</li>
+                            <li>Vite</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 个人理念 -->
+        <section class="philosophy-section">
+            <div class="container">
+                <h2 class="section-title">个人理念</h2>
+                <div class="philosophy-content">
+                    <div class="philosophy-item">
+                        <h3>代码质量</h3>
+                        <p>
+                            我相信代码是写给人看的，机器只是恰好能执行它。因此，我注重代码的可读性、
+                            可维护性和可扩展性。清晰的命名、合理的结构、适当的注释都是高质量代码的重要组成部分。
+                        </p>
+                    </div>
+                    <div class="philosophy-item">
+                        <h3>用户体验</h3>
+                        <p>
+                            技术服务于用户，用户体验永远是第一位的。我关注每一个交互细节，
+                            从页面加载速度到动画流畅度，从响应式设计到可访问性，都力求做到最好。
+                        </p>
+                    </div>
+                    <div class="philosophy-item">
+                        <h3>持续学习</h3>
+                        <p>
+                            技术在不断进步，保持学习是每个开发者的必修课。我通过阅读技术博客、
+                            参与开源项目、实践新技术来不断提升自己，保持对技术的热情和好奇心。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>快速链接</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="about.html">关于我</a></li>
+                        <li><a href="portfolio.html">作品展示</a></li>
+                        <li><a href="interests.html">兴趣爱好</a></li>
+                        <li><a href="contact.html">联系我</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>联系方式</h4>
+                    <ul class="footer-links">
+                        <li>邮箱：example@email.com</li>
+                        <li>GitHub：github.com/username</li>
+                        <li>微信：wechat_id</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>关注我</h4>
+                    <p>欢迎关注我的社交媒体账号，获取更多更新</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 个人主页. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
